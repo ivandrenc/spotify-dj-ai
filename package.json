@@ -1,0 +1,5 @@
+{
+  "name": "spotify-dj-ai",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"]
+}
